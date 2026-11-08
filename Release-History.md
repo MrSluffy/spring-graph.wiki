@@ -3,7 +3,7 @@
 | Version | Status | Where | Notes |
 |---|---|---|---|
 | Unreleased | In development | `development` branch | `@Qualifier`, `@Primary`, `@Fallback` resolution; decorator fix; `@Named` reported as SG008; GitHub Packages now receives Gradle module metadata and signatures |
-| `0.1.0-rc.2` | Tagged | Release pipeline result not yet confirmed | Fixed GitHub Packages upload (module metadata, signatures, lowercase owner) |
+| `0.1.0-rc.2` | Published | GitHub Packages | Fixed GitHub Packages upload (module metadata, signatures, lowercase owner) |
 | `0.1.0-rc.1` | Published | GitHub Packages | First pipeline run. Missing the Gradle `.module` file and signatures on GitHub Packages; Gradle still resolves it through the POM |
 
 Pre-release versions are for testing the release pipeline. The first intended public release is `0.1.0`.
